@@ -1,0 +1,17 @@
+{
+  "CAPfr": {
+    "url": "https://github.com/RyanJamesSchultz/CAPfr",
+    "commit": "9341d21ef76e06af322cae633544c78d87e6b55f",
+    "publication": "10.1038/s43247-025-02881-2",
+    "archive_sha256": "a8956370cf2b75ad746489dd53cd02f1a317b702ce1c6c07ef6257623ecb3736",
+    "license": "GPL-3.0-or-later",
+    "transformation": "Read published chronologically sorted D.M array; retain finite magnitudes and original one-based indices. Preserve all released catalogue slices, including potentially overlapping subsets."
+  },
+  "Li2026": {
+    "doi": "10.22002/c85b2-td293",
+    "publication": "10.1038/s41467-026-72219-9",
+    "license": "CC0-1.0 (repository metadata)",
+    "archive_sha256": "5462b470545a1ee8750d266401e61fdef5182465588f61e967970227a48a7513",
+    "transformation": "Sort the two RealTimeMonitoring example catalogues by timestamp; preserve reported magnitude. Use the magnitude cutoffs fixed in the source monitoring scripts."
+  }
+}

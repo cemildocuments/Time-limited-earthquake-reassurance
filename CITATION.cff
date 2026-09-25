@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this software when using these numerical experiments."
+type: software
+title: "Time-limited earthquake reassurance: reproducible experiments"
+version: 1.0.0
+date-released: 2026-09-24
+license: MIT
+authors:
+  - family-names: Yavas
+    given-names: Cemil Emre
+    orcid: "https://orcid.org/0009-0006-9552-1731"
+  - family-names: Kadlec
+    given-names: Christopher
+    orcid: "https://orcid.org/0009-0008-2377-9113"

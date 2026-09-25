@@ -1,0 +1,152 @@
+[
+  {
+    "id": "FORGE-c1",
+    "source": "CAPfr",
+    "Mc": -1.2,
+    "n_finite": 2147,
+    "n_selected": 787,
+    "max_magnitude": -0.1,
+    "file": "data/catalogues/FORGE-c1.csv",
+    "sha256": "8b852d2d58182467889c0db263ff837686c62282cc0b44684315b114f17cb63a"
+  },
+  {
+    "id": "FORGE-c2",
+    "source": "CAPfr",
+    "Mc": 0.15,
+    "n_finite": 457,
+    "n_selected": 272,
+    "max_magnitude": 1.15,
+    "file": "data/catalogues/FORGE-c2.csv",
+    "sha256": "cea6cfcdc068c72a8785cfb90893d7d6ac2824da3bc2de693d12046c1b675593"
+  },
+  {
+    "id": "FORGE-c2a",
+    "source": "CAPfr",
+    "Mc": -1.2,
+    "n_finite": 5283,
+    "n_selected": 2479,
+    "max_magnitude": 0.62,
+    "file": "data/catalogues/FORGE-c2a.csv",
+    "sha256": "53da2052783e97a5a14561acd8bc6a04aa4c35cff3dfb7b84d63383cb93d3c52"
+  },
+  {
+    "id": "PNR1z-all",
+    "source": "CAPfr",
+    "Mc": -0.7,
+    "n_finite": 38453,
+    "n_selected": 7073,
+    "max_magnitude": 1.9,
+    "file": "data/catalogues/PNR1z-all.csv",
+    "sha256": "495b14cde743afac95e943d56e2ea2b78484e7e33944fa17652f3197f1b3ce4c"
+  },
+  {
+    "id": "PNR2-cE",
+    "source": "CAPfr",
+    "Mc": -1.0,
+    "n_finite": 41772,
+    "n_selected": 3177,
+    "max_magnitude": 2.9,
+    "file": "data/catalogues/PNR2-cE.csv",
+    "sha256": "a1f22fa9be889268b9a6d8802f2b3f5003b24ef060d98fe67f7875f7379a41ca"
+  },
+  {
+    "id": "PNR2-cW",
+    "source": "CAPfr",
+    "Mc": -1.0,
+    "n_finite": 11304,
+    "n_selected": 2971,
+    "max_magnitude": 0.6,
+    "file": "data/catalogues/PNR2-cW.csv",
+    "sha256": "31353199af0fa4132a127bb2855dd79075425768fda8eaaf9bf8140df924a277"
+  },
+  {
+    "id": "PNR2-s4",
+    "source": "CAPfr",
+    "Mc": -1.0,
+    "n_finite": 2612,
+    "n_selected": 834,
+    "max_magnitude": 0.8,
+    "file": "data/catalogues/PNR2-s4.csv",
+    "sha256": "35fe0c590d6ef0413ddb5ffabe96bdcb5046d107f78770c459c528afa0500be0"
+  },
+  {
+    "id": "SSFS00-all",
+    "source": "CAPfr",
+    "Mc": 0.1,
+    "n_finite": 7215,
+    "n_selected": 1306,
+    "max_magnitude": 1.86,
+    "file": "data/catalogues/SSFS00-all.csv",
+    "sha256": "7948e45b1b23e7844d872a7c8f8bd7f297891f9568f14e2d832b0cd30d18875a"
+  },
+  {
+    "id": "SSFS03-all",
+    "source": "CAPfr",
+    "Mc": 0.2,
+    "n_finite": 4728,
+    "n_selected": 1210,
+    "max_magnitude": 2.87,
+    "file": "data/catalogues/SSFS03-all.csv",
+    "sha256": "df102ce8b9abd1ca314f17637a1fbf595e0d7d71b3f8605d7b224fac94450ebd"
+  },
+  {
+    "id": "SSFS04-all",
+    "source": "CAPfr",
+    "Mc": -0.9,
+    "n_finite": 5753,
+    "n_selected": 3001,
+    "max_magnitude": 2.3,
+    "file": "data/catalogues/SSFS04-all.csv",
+    "sha256": "8492c9b9d26d895e6022766c4122365600892ac14352f4bdad7105a16b2dd49c"
+  },
+  {
+    "id": "SSFS05-all",
+    "source": "CAPfr",
+    "Mc": -0.2,
+    "n_finite": 3706,
+    "n_selected": 1339,
+    "max_magnitude": 2.3,
+    "file": "data/catalogues/SSFS05-all.csv",
+    "sha256": "24bf826c672f505810f04f7b80ca697ac96e44db3549bbf6611f2166036edcce"
+  },
+  {
+    "id": "SSFS93-all",
+    "source": "CAPfr",
+    "Mc": -0.5,
+    "n_finite": 10743,
+    "n_selected": 4915,
+    "max_magnitude": 2.2,
+    "file": "data/catalogues/SSFS93-all.csv",
+    "sha256": "6fd11abcec04057a0d32b6a6814a50e31662f566ccbf81bacb7e60e0c5f70c34"
+  },
+  {
+    "id": "St1-all",
+    "source": "CAPfr",
+    "Mc": 0.4,
+    "n_finite": 1977,
+    "n_selected": 675,
+    "max_magnitude": 1.87,
+    "file": "data/catalogues/St1-all.csv",
+    "sha256": "e56562eeb96e247378e8cfc575c1cf5017308856e23036f9392084823b5bb56b"
+  },
+  {
+    "id": "Basel",
+    "source": "Li2026",
+    "Mc": 0.7,
+    "n_finite": 263212,
+    "n_selected": 2609,
+    "max_magnitude": 3.14,
+    "file": "data/catalogues/Basel.csv",
+    "sha256": "94a225164725b35a483aca650f339a09bfd0b91b72629fc36161a9d192d3a564"
+  },
+  {
+    "id": "Decatur",
+    "source": "Li2026",
+    "Mc": -0.6,
+    "n_finite": 4293,
+    "n_selected": 1457,
+    "max_magnitude": 1.17,
+    "file": "data/catalogues/Decatur.csv",
+    "sha256": "b07a04ac4e151b26907559f1aa4c838848712749989b97d29682a5a34f4eb603"
+  }
+]
