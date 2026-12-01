@@ -1,0 +1,326 @@
+[
+  {
+    "case": 0,
+    "b_min": 0.8,
+    "duration": 2048,
+    "nu": 0.00029296875,
+    "derived_delta": 6.381290823745544e-05,
+    "method": "fixed",
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 1.054018445322793e-05,
+    "safe_certificate_fraction": 4.102564102564103e-05,
+    "maximum_actual_increase": 6.381290823742614e-05
+  },
+  {
+    "case": 0,
+    "b_min": 0.8,
+    "duration": 2048,
+    "nu": 0.00029296875,
+    "derived_delta": 6.381290823745544e-05,
+    "method": "gr_derived",
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.0,
+    "safe_certificate_fraction": 0.0,
+    "maximum_actual_increase": 6.381290823742614e-05
+  },
+  {
+    "case": 0,
+    "b_min": 0.8,
+    "duration": 2048,
+    "nu": 0.00029296875,
+    "derived_delta": 6.381290823745544e-05,
+    "method": "stationary",
+    "replications": 3000,
+    "false_trajectories": 8,
+    "false_probability": 0.0026666666666666666,
+    "false_ci": [
+      0.0013518647401935516,
+      0.005253496791930672
+    ],
+    "certificate_fraction": 0.0003135704874835309,
+    "safe_certificate_fraction": 0.0009641025641025641,
+    "maximum_actual_increase": 6.381290823742614e-05
+  },
+  {
+    "case": 1,
+    "b_min": 0.8,
+    "duration": 8192,
+    "nu": 7.32421875e-05,
+    "derived_delta": 1.5959281090812465e-05,
+    "method": "fixed",
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 1.185770750988142e-05,
+    "safe_certificate_fraction": 3.846153846153846e-05,
+    "maximum_actual_increase": 1.595928109079936e-05
+  },
+  {
+    "case": 1,
+    "b_min": 0.8,
+    "duration": 8192,
+    "nu": 7.32421875e-05,
+    "derived_delta": 1.5959281090812465e-05,
+    "method": "gr_derived",
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.0,
+    "safe_certificate_fraction": 0.0,
+    "maximum_actual_increase": 1.595928109079936e-05
+  },
+  {
+    "case": 1,
+    "b_min": 0.8,
+    "duration": 8192,
+    "nu": 7.32421875e-05,
+    "derived_delta": 1.5959281090812465e-05,
+    "method": "stationary",
+    "replications": 3000,
+    "false_trajectories": 10,
+    "false_probability": 0.0033333333333333335,
+    "false_ci": [
+      0.0018116337615376185,
+      0.006125355972286172
+    ],
+    "certificate_fraction": 0.00030961791831357046,
+    "safe_certificate_fraction": 0.0007008547008547008,
+    "maximum_actual_increase": 1.595928109079936e-05
+  },
+  {
+    "case": 2,
+    "b_min": 1.2,
+    "duration": 2048,
+    "nu": 0.00029296875,
+    "derived_delta": 1.6029077835683034e-05,
+    "method": "fixed",
+    "replications": 3000,
+    "false_trajectories": 127,
+    "false_probability": 0.042333333333333334,
+    "false_ci": [
+      0.03569444849435774,
+      0.05014279103889063
+    ],
+    "certificate_fraction": 0.09342951251646904,
+    "safe_certificate_fraction": 0.2735387596899225,
+    "maximum_actual_increase": 1.602907783569002e-05
+  },
+  {
+    "case": 2,
+    "b_min": 1.2,
+    "duration": 2048,
+    "nu": 0.00029296875,
+    "derived_delta": 1.6029077835683034e-05,
+    "method": "gr_derived",
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.0,
+    "safe_certificate_fraction": 0.0,
+    "maximum_actual_increase": 1.602907783569002e-05
+  },
+  {
+    "case": 2,
+    "b_min": 1.2,
+    "duration": 2048,
+    "nu": 0.00029296875,
+    "derived_delta": 1.6029077835683034e-05,
+    "method": "stationary",
+    "replications": 3000,
+    "false_trajectories": 2990,
+    "false_probability": 0.9966666666666667,
+    "false_ci": [
+      0.9938746440277139,
+      0.9981883662384624
+    ],
+    "certificate_fraction": 0.3332121212121212,
+    "safe_certificate_fraction": 0.6819728682170543,
+    "maximum_actual_increase": 1.602907783569002e-05
+  },
+  {
+    "case": 3,
+    "b_min": 1.2,
+    "duration": 8192,
+    "nu": 7.32421875e-05,
+    "derived_delta": 4.008790162865927e-06,
+    "method": "fixed",
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.135064558629776,
+    "safe_certificate_fraction": 0.20964008179959098,
+    "maximum_actual_increase": 4.008790162879361e-06
+  },
+  {
+    "case": 3,
+    "b_min": 1.2,
+    "duration": 8192,
+    "nu": 7.32421875e-05,
+    "derived_delta": 4.008790162865927e-06,
+    "method": "gr_derived",
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.0157931488801054,
+    "safe_certificate_fraction": 0.024513292433537833,
+    "maximum_actual_increase": 4.008790162879361e-06
+  },
+  {
+    "case": 3,
+    "b_min": 1.2,
+    "duration": 8192,
+    "nu": 7.32421875e-05,
+    "derived_delta": 4.008790162865927e-06,
+    "method": "stationary",
+    "replications": 3000,
+    "false_trajectories": 2822,
+    "false_probability": 0.9406666666666667,
+    "false_ci": [
+      0.9316358999894891,
+      0.9485703413339235
+    ],
+    "certificate_fraction": 0.5961594202898551,
+    "safe_certificate_fraction": 0.8304458077709611,
+    "maximum_actual_increase": 4.008790162879361e-06
+  },
+  {
+    "case": 4,
+    "b_min": 1.6,
+    "duration": 2048,
+    "nu": 0.00029296875,
+    "derived_delta": 4.026322312506311e-06,
+    "method": "fixed",
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.3645507246376812,
+    "safe_certificate_fraction": 0.3645507246376812,
+    "maximum_actual_increase": 4.026322312504667e-06
+  },
+  {
+    "case": 4,
+    "b_min": 1.6,
+    "duration": 2048,
+    "nu": 0.00029296875,
+    "derived_delta": 4.026322312506311e-06,
+    "method": "gr_derived",
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.12450329380764162,
+    "safe_certificate_fraction": 0.12450329380764162,
+    "maximum_actual_increase": 4.026322312504667e-06
+  },
+  {
+    "case": 4,
+    "b_min": 1.6,
+    "duration": 2048,
+    "nu": 0.00029296875,
+    "derived_delta": 4.026322312506311e-06,
+    "method": "stationary",
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.939251646903821,
+    "safe_certificate_fraction": 0.939251646903821,
+    "maximum_actual_increase": 4.026322312504667e-06
+  },
+  {
+    "case": 5,
+    "b_min": 1.6,
+    "duration": 8192,
+    "nu": 7.32421875e-05,
+    "derived_delta": 1.006962561687199e-06,
+    "method": "fixed",
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.6025415019762846,
+    "safe_certificate_fraction": 0.6025415019762846,
+    "maximum_actual_increase": 1.006962561688786e-06
+  },
+  {
+    "case": 5,
+    "b_min": 1.6,
+    "duration": 8192,
+    "nu": 7.32421875e-05,
+    "derived_delta": 1.006962561687199e-06,
+    "method": "gr_derived",
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.8578656126482214,
+    "safe_certificate_fraction": 0.8578656126482214,
+    "maximum_actual_increase": 1.006962561688786e-06
+  },
+  {
+    "case": 5,
+    "b_min": 1.6,
+    "duration": 8192,
+    "nu": 7.32421875e-05,
+    "derived_delta": 1.006962561687199e-06,
+    "method": "stationary",
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.940654808959157,
+    "safe_certificate_fraction": 0.940654808959157,
+    "maximum_actual_increase": 1.006962561688786e-06
+  }
+]

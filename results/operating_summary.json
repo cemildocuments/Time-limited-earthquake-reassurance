@@ -1,0 +1,1794 @@
+[
+  {
+    "case": "safe",
+    "method": "GR_plugin",
+    "rule": "nominal",
+    "threshold": 0.1,
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 1.0,
+    "safe_certificate_fraction": 1.0,
+    "safe_certificate_se": 0.0
+  },
+  {
+    "case": "safe",
+    "method": "plugin",
+    "rule": "nominal",
+    "threshold": 0.1,
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.9999710144927537,
+    "safe_certificate_fraction": 0.9999710144927537,
+    "safe_certificate_se": 8.72487647428415e-06
+  },
+  {
+    "case": "safe",
+    "method": "pointwise_rolling",
+    "rule": "nominal",
+    "threshold": 0.1,
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.8983372859025033,
+    "safe_certificate_fraction": 0.8983372859025033,
+    "safe_certificate_se": 0.0008425374345959514
+  },
+  {
+    "case": "safe",
+    "method": "pointwise_scan",
+    "rule": "nominal",
+    "threshold": 0.1,
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.9910197628458497,
+    "safe_certificate_fraction": 0.9910197628458497,
+    "safe_certificate_se": 0.00013927018043992885
+  },
+  {
+    "case": "safe",
+    "method": "bonferroni_scan",
+    "rule": "nominal",
+    "threshold": 0.1,
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.9218827404479578,
+    "safe_certificate_fraction": 0.9218827404479578,
+    "safe_certificate_se": 0.0003609302776521893
+  },
+  {
+    "case": "safe",
+    "method": "cs_d0",
+    "rule": "nominal",
+    "threshold": 0.1,
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.9259156785243743,
+    "safe_certificate_fraction": 0.9259156785243743,
+    "safe_certificate_se": 0.0004316655705041674
+  },
+  {
+    "case": "safe",
+    "method": "cs_d2e-06",
+    "rule": "nominal",
+    "threshold": 0.1,
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.8568787878787877,
+    "safe_certificate_fraction": 0.8568787878787877,
+    "safe_certificate_se": 0.0014969702749149955
+  },
+  {
+    "case": "safe",
+    "method": "GR_plugin",
+    "rule": "risk_matched",
+    "threshold": 0.04795025860303387,
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 1.0,
+    "safe_certificate_fraction": 1.0,
+    "safe_certificate_se": 0.0
+  },
+  {
+    "case": "safe",
+    "method": "plugin",
+    "rule": "risk_matched",
+    "threshold": -5e-324,
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.0,
+    "safe_certificate_fraction": 0.0,
+    "safe_certificate_se": 0.0
+  },
+  {
+    "case": "safe",
+    "method": "pointwise_rolling",
+    "rule": "risk_matched",
+    "threshold": 0.05683156480003131,
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.0,
+    "safe_certificate_fraction": 0.0,
+    "safe_certificate_se": 0.0
+  },
+  {
+    "case": "safe",
+    "method": "pointwise_scan",
+    "rule": "risk_matched",
+    "threshold": 0.03516628091340785,
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.9152147562582345,
+    "safe_certificate_fraction": 0.9152147562582345,
+    "safe_certificate_se": 0.0008549405548024968
+  },
+  {
+    "case": "safe",
+    "method": "bonferroni_scan",
+    "rule": "risk_matched",
+    "threshold": 0.05604489985310502,
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.803509881422925,
+    "safe_certificate_fraction": 0.803509881422925,
+    "safe_certificate_se": 0.001029813320673686
+  },
+  {
+    "case": "safe",
+    "method": "cs_d0",
+    "rule": "risk_matched",
+    "threshold": 0.057301944032588564,
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.8130013175230567,
+    "safe_certificate_fraction": 0.8130013175230567,
+    "safe_certificate_se": 0.001097796296058455
+  },
+  {
+    "case": "safe",
+    "method": "cs_d2e-06",
+    "rule": "risk_matched",
+    "threshold": 0.1,
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.8568787878787877,
+    "safe_certificate_fraction": 0.8568787878787877,
+    "safe_certificate_se": 0.0014969702749149955
+  },
+  {
+    "case": "boundary",
+    "method": "GR_plugin",
+    "rule": "nominal",
+    "threshold": 0.1,
+    "replications": 3000,
+    "false_trajectories": 3000,
+    "false_probability": 1.0,
+    "false_ci": [
+      0.9987211512746742,
+      1.0
+    ],
+    "certificate_fraction": 0.48395520421607385,
+    "safe_certificate_fraction": null,
+    "safe_certificate_se": null
+  },
+  {
+    "case": "boundary",
+    "method": "plugin",
+    "rule": "nominal",
+    "threshold": 0.1,
+    "replications": 3000,
+    "false_trajectories": 3000,
+    "false_probability": 1.0,
+    "false_ci": [
+      0.9987211512746742,
+      1.0
+    ],
+    "certificate_fraction": 0.5429249011857707,
+    "safe_certificate_fraction": null,
+    "safe_certificate_se": null
+  },
+  {
+    "case": "boundary",
+    "method": "pointwise_rolling",
+    "rule": "nominal",
+    "threshold": 0.1,
+    "replications": 3000,
+    "false_trajectories": 2817,
+    "false_probability": 0.939,
+    "false_ci": [
+      0.9298615018446234,
+      0.9470156689745403
+    ],
+    "certificate_fraction": 0.027093544137022398,
+    "safe_certificate_fraction": null,
+    "safe_certificate_se": null
+  },
+  {
+    "case": "boundary",
+    "method": "pointwise_scan",
+    "rule": "nominal",
+    "threshold": 0.1,
+    "replications": 3000,
+    "false_trajectories": 2940,
+    "false_probability": 0.98,
+    "false_ci": [
+      0.9743421221170571,
+      0.9844301831066299
+    ],
+    "certificate_fraction": 0.1486231884057971,
+    "safe_certificate_fraction": null,
+    "safe_certificate_se": null
+  },
+  {
+    "case": "boundary",
+    "method": "bonferroni_scan",
+    "rule": "nominal",
+    "threshold": 0.1,
+    "replications": 3000,
+    "false_trajectories": 7,
+    "false_probability": 0.0023333333333333335,
+    "false_ci": [
+      0.0011307320906370835,
+      0.004808815340637359
+    ],
+    "certificate_fraction": 3.820816864295125e-05,
+    "safe_certificate_fraction": null,
+    "safe_certificate_se": null
+  },
+  {
+    "case": "boundary",
+    "method": "cs_d0",
+    "rule": "nominal",
+    "threshold": 0.1,
+    "replications": 3000,
+    "false_trajectories": 9,
+    "false_probability": 0.003,
+    "false_ci": [
+      0.0015791325142942543,
+      0.005692043118679753
+    ],
+    "certificate_fraction": 3.16205533596838e-05,
+    "safe_certificate_fraction": null,
+    "safe_certificate_se": null
+  },
+  {
+    "case": "boundary",
+    "method": "cs_d2e-06",
+    "rule": "nominal",
+    "threshold": 0.1,
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.0,
+    "safe_certificate_fraction": null,
+    "safe_certificate_se": null
+  },
+  {
+    "case": "boundary",
+    "method": "GR_plugin",
+    "rule": "risk_matched",
+    "threshold": 0.04795025860303387,
+    "replications": 3000,
+    "false_trajectories": 152,
+    "false_probability": 0.050666666666666665,
+    "false_ci": [
+      0.04337731140028998,
+      0.05910528065420295
+    ],
+    "certificate_fraction": 0.0003280632411067193,
+    "safe_certificate_fraction": null,
+    "safe_certificate_se": null
+  },
+  {
+    "case": "boundary",
+    "method": "plugin",
+    "rule": "risk_matched",
+    "threshold": -5e-324,
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.0,
+    "safe_certificate_fraction": null,
+    "safe_certificate_se": null
+  },
+  {
+    "case": "boundary",
+    "method": "pointwise_rolling",
+    "rule": "risk_matched",
+    "threshold": 0.05683156480003131,
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.0,
+    "safe_certificate_fraction": null,
+    "safe_certificate_se": null
+  },
+  {
+    "case": "boundary",
+    "method": "pointwise_scan",
+    "rule": "risk_matched",
+    "threshold": 0.03516628091340785,
+    "replications": 3000,
+    "false_trajectories": 11,
+    "false_probability": 0.0036666666666666666,
+    "false_ci": [
+      0.0020486685952001804,
+      0.006554135239473392
+    ],
+    "certificate_fraction": 3.4255599472990775e-05,
+    "safe_certificate_fraction": null,
+    "safe_certificate_se": null
+  },
+  {
+    "case": "boundary",
+    "method": "bonferroni_scan",
+    "rule": "risk_matched",
+    "threshold": 0.05604489985310502,
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.0,
+    "safe_certificate_fraction": null,
+    "safe_certificate_se": null
+  },
+  {
+    "case": "boundary",
+    "method": "cs_d0",
+    "rule": "risk_matched",
+    "threshold": 0.057301944032588564,
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.0,
+    "safe_certificate_fraction": null,
+    "safe_certificate_se": null
+  },
+  {
+    "case": "boundary",
+    "method": "cs_d2e-06",
+    "rule": "risk_matched",
+    "threshold": 0.1,
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.0,
+    "safe_certificate_fraction": null,
+    "safe_certificate_se": null
+  },
+  {
+    "case": "unsafe",
+    "method": "GR_plugin",
+    "rule": "nominal",
+    "threshold": 0.1,
+    "replications": 3000,
+    "false_trajectories": 2913,
+    "false_probability": 0.971,
+    "false_ci": [
+      0.9643665834064927,
+      0.9764287410942503
+    ],
+    "certificate_fraction": 0.035654808959156785,
+    "safe_certificate_fraction": null,
+    "safe_certificate_se": null
+  },
+  {
+    "case": "unsafe",
+    "method": "plugin",
+    "rule": "nominal",
+    "threshold": 0.1,
+    "replications": 3000,
+    "false_trajectories": 3000,
+    "false_probability": 1.0,
+    "false_ci": [
+      0.9987211512746742,
+      1.0
+    ],
+    "certificate_fraction": 0.22093675889328065,
+    "safe_certificate_fraction": null,
+    "safe_certificate_se": null
+  },
+  {
+    "case": "unsafe",
+    "method": "pointwise_rolling",
+    "rule": "nominal",
+    "threshold": 0.1,
+    "replications": 3000,
+    "false_trajectories": 1248,
+    "false_probability": 0.416,
+    "false_ci": [
+      0.3984807343103234,
+      0.4337341122755314
+    ],
+    "certificate_fraction": 0.004006587615283267,
+    "safe_certificate_fraction": null,
+    "safe_certificate_se": null
+  },
+  {
+    "case": "unsafe",
+    "method": "pointwise_scan",
+    "rule": "nominal",
+    "threshold": 0.1,
+    "replications": 3000,
+    "false_trajectories": 1590,
+    "false_probability": 0.53,
+    "false_ci": [
+      0.5121133099841721,
+      0.5478099590923085
+    ],
+    "certificate_fraction": 0.008042160737812911,
+    "safe_certificate_fraction": null,
+    "safe_certificate_se": null
+  },
+  {
+    "case": "unsafe",
+    "method": "bonferroni_scan",
+    "rule": "nominal",
+    "threshold": 0.1,
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.0,
+    "safe_certificate_fraction": null,
+    "safe_certificate_se": null
+  },
+  {
+    "case": "unsafe",
+    "method": "cs_d0",
+    "rule": "nominal",
+    "threshold": 0.1,
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.0,
+    "safe_certificate_fraction": null,
+    "safe_certificate_se": null
+  },
+  {
+    "case": "unsafe",
+    "method": "cs_d2e-06",
+    "rule": "nominal",
+    "threshold": 0.1,
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.0,
+    "safe_certificate_fraction": null,
+    "safe_certificate_se": null
+  },
+  {
+    "case": "unsafe",
+    "method": "GR_plugin",
+    "rule": "risk_matched",
+    "threshold": 0.04795025860303387,
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.0,
+    "safe_certificate_fraction": null,
+    "safe_certificate_se": null
+  },
+  {
+    "case": "unsafe",
+    "method": "plugin",
+    "rule": "risk_matched",
+    "threshold": -5e-324,
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.0,
+    "safe_certificate_fraction": null,
+    "safe_certificate_se": null
+  },
+  {
+    "case": "unsafe",
+    "method": "pointwise_rolling",
+    "rule": "risk_matched",
+    "threshold": 0.05683156480003131,
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.0,
+    "safe_certificate_fraction": null,
+    "safe_certificate_se": null
+  },
+  {
+    "case": "unsafe",
+    "method": "pointwise_scan",
+    "rule": "risk_matched",
+    "threshold": 0.03516628091340785,
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.0,
+    "safe_certificate_fraction": null,
+    "safe_certificate_se": null
+  },
+  {
+    "case": "unsafe",
+    "method": "bonferroni_scan",
+    "rule": "risk_matched",
+    "threshold": 0.05604489985310502,
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.0,
+    "safe_certificate_fraction": null,
+    "safe_certificate_se": null
+  },
+  {
+    "case": "unsafe",
+    "method": "cs_d0",
+    "rule": "risk_matched",
+    "threshold": 0.057301944032588564,
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.0,
+    "safe_certificate_fraction": null,
+    "safe_certificate_se": null
+  },
+  {
+    "case": "unsafe",
+    "method": "cs_d2e-06",
+    "rule": "risk_matched",
+    "threshold": 0.1,
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.0,
+    "safe_certificate_fraction": null,
+    "safe_certificate_se": null
+  },
+  {
+    "case": "ramp",
+    "method": "GR_plugin",
+    "rule": "nominal",
+    "threshold": 0.1,
+    "replications": 3000,
+    "false_trajectories": 2898,
+    "false_probability": 0.966,
+    "false_ci": [
+      0.9588957805166788,
+      0.9719123324713174
+    ],
+    "certificate_fraction": 0.8318458498023715,
+    "safe_certificate_fraction": 0.9805479674796748,
+    "safe_certificate_se": 0.00033993118104323896
+  },
+  {
+    "case": "ramp",
+    "method": "plugin",
+    "rule": "nominal",
+    "threshold": 0.1,
+    "replications": 3000,
+    "false_trajectories": 2993,
+    "false_probability": 0.9976666666666667,
+    "false_ci": [
+      0.9951911846593626,
+      0.9988692679093629
+    ],
+    "certificate_fraction": 0.8457667984189723,
+    "safe_certificate_fraction": 0.9608731707317073,
+    "safe_certificate_se": 0.0005046358764272448
+  },
+  {
+    "case": "ramp",
+    "method": "pointwise_rolling",
+    "rule": "nominal",
+    "threshold": 0.1,
+    "replications": 3000,
+    "false_trajectories": 702,
+    "false_probability": 0.234,
+    "false_ci": [
+      0.21919614262289566,
+      0.24948420489897777
+    ],
+    "certificate_fraction": 0.6149973649538867,
+    "safe_certificate_fraction": 0.7562243902439024,
+    "safe_certificate_se": 0.0007386495582197682
+  },
+  {
+    "case": "ramp",
+    "method": "pointwise_scan",
+    "rule": "nominal",
+    "threshold": 0.1,
+    "replications": 3000,
+    "false_trajectories": 3000,
+    "false_probability": 1.0,
+    "false_ci": [
+      0.9987211512746742,
+      1.0
+    ],
+    "certificate_fraction": 0.9841436100131751,
+    "safe_certificate_fraction": 0.9940227642276426,
+    "safe_certificate_se": 6.982957885768921e-05
+  },
+  {
+    "case": "ramp",
+    "method": "bonferroni_scan",
+    "rule": "nominal",
+    "threshold": 0.1,
+    "replications": 3000,
+    "false_trajectories": 3000,
+    "false_probability": 1.0,
+    "false_ci": [
+      0.9987211512746742,
+      1.0
+    ],
+    "certificate_fraction": 0.8549986824769433,
+    "safe_certificate_fraction": 0.9269008130081302,
+    "safe_certificate_se": 0.00017441015846957183
+  },
+  {
+    "case": "ramp",
+    "method": "cs_d0",
+    "rule": "nominal",
+    "threshold": 0.1,
+    "replications": 3000,
+    "false_trajectories": 2998,
+    "false_probability": 0.9993333333333333,
+    "false_ci": [
+      0.9975723661607839,
+      0.9998171569121904
+    ],
+    "certificate_fraction": 0.85567720685112,
+    "safe_certificate_fraction": 0.9360422764227642,
+    "safe_certificate_se": 0.0002069338936457632
+  },
+  {
+    "case": "ramp",
+    "method": "cs_d2e-06",
+    "rule": "nominal",
+    "threshold": 0.1,
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.5912832674571805,
+    "safe_certificate_fraction": 0.729730081300813,
+    "safe_certificate_se": 0.0008015915888999795
+  },
+  {
+    "case": "ramp",
+    "method": "GR_plugin",
+    "rule": "risk_matched",
+    "threshold": 0.04795025860303387,
+    "replications": 3000,
+    "false_trajectories": 4,
+    "false_probability": 0.0013333333333333333,
+    "false_ci": [
+      0.0005186256496617009,
+      0.0034234794790633924
+    ],
+    "certificate_fraction": 0.6577536231884058,
+    "safe_certificate_fraction": 0.8117512195121951,
+    "safe_certificate_se": 0.00047147513380844106
+  },
+  {
+    "case": "ramp",
+    "method": "plugin",
+    "rule": "risk_matched",
+    "threshold": -5e-324,
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.0,
+    "safe_certificate_fraction": 0.0,
+    "safe_certificate_se": 0.0
+  },
+  {
+    "case": "ramp",
+    "method": "pointwise_rolling",
+    "rule": "risk_matched",
+    "threshold": 0.05683156480003131,
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.0,
+    "safe_certificate_fraction": 0.0,
+    "safe_certificate_se": 0.0
+  },
+  {
+    "case": "ramp",
+    "method": "pointwise_scan",
+    "rule": "risk_matched",
+    "threshold": 0.03516628091340785,
+    "replications": 3000,
+    "false_trajectories": 136,
+    "false_probability": 0.04533333333333334,
+    "false_ci": [
+      0.038452586272197074,
+      0.053376980168699344
+    ],
+    "certificate_fraction": 0.7118089591567853,
+    "safe_certificate_fraction": 0.8775918699186993,
+    "safe_certificate_se": 0.0007593467652991085
+  },
+  {
+    "case": "ramp",
+    "method": "bonferroni_scan",
+    "rule": "risk_matched",
+    "threshold": 0.05604489985310502,
+    "replications": 3000,
+    "false_trajectories": 136,
+    "false_probability": 0.04533333333333334,
+    "false_ci": [
+      0.038452586272197074,
+      0.053376980168699344
+    ],
+    "certificate_fraction": 0.6326534914361002,
+    "safe_certificate_fraction": 0.7799121951219512,
+    "safe_certificate_se": 0.0008310029539283177
+  },
+  {
+    "case": "ramp",
+    "method": "cs_d0",
+    "rule": "risk_matched",
+    "threshold": 0.057301944032588564,
+    "replications": 3000,
+    "false_trajectories": 136,
+    "false_probability": 0.04533333333333334,
+    "false_ci": [
+      0.038452586272197074,
+      0.053376980168699344
+    ],
+    "certificate_fraction": 0.6470974967061923,
+    "safe_certificate_fraction": 0.7977382113821138,
+    "safe_certificate_se": 0.0008668951115639163
+  },
+  {
+    "case": "ramp",
+    "method": "cs_d2e-06",
+    "rule": "risk_matched",
+    "threshold": 0.1,
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.5912832674571805,
+    "safe_certificate_fraction": 0.729730081300813,
+    "safe_certificate_se": 0.0008015915888999795
+  },
+  {
+    "case": "recovery",
+    "method": "GR_plugin",
+    "rule": "nominal",
+    "threshold": 0.1,
+    "replications": 3000,
+    "false_trajectories": 67,
+    "false_probability": 0.022333333333333334,
+    "false_ci": [
+      0.01762477500157414,
+      0.028263618480687265
+    ],
+    "certificate_fraction": 0.7507483530961792,
+    "safe_certificate_fraction": 0.983979274611399,
+    "safe_certificate_se": 7.34625593375003e-05
+  },
+  {
+    "case": "recovery",
+    "method": "plugin",
+    "rule": "nominal",
+    "threshold": 0.1,
+    "replications": 3000,
+    "false_trajectories": 2231,
+    "false_probability": 0.7436666666666667,
+    "false_ci": [
+      0.7277384079298457,
+      0.7589716997913456
+    ],
+    "certificate_fraction": 0.7612042160737813,
+    "safe_certificate_fraction": 0.9790103626943005,
+    "safe_certificate_se": 0.00017569654176147892
+  },
+  {
+    "case": "recovery",
+    "method": "pointwise_rolling",
+    "rule": "nominal",
+    "threshold": 0.1,
+    "replications": 3000,
+    "false_trajectories": 38,
+    "false_probability": 0.012666666666666666,
+    "false_ci": [
+      0.00924242683594685,
+      0.01733735772167086
+    ],
+    "certificate_fraction": 0.6647325428194993,
+    "safe_certificate_fraction": 0.8712849740932641,
+    "safe_certificate_se": 0.0009468647807232811
+  },
+  {
+    "case": "recovery",
+    "method": "pointwise_scan",
+    "rule": "nominal",
+    "threshold": 0.1,
+    "replications": 3000,
+    "false_trajectories": 81,
+    "false_probability": 0.027,
+    "false_ci": [
+      0.021777157175250608,
+      0.033432633718907756
+    ],
+    "certificate_fraction": 0.7386706192358367,
+    "safe_certificate_fraction": 0.9680863557858378,
+    "safe_certificate_se": 0.00018753143491406833
+  },
+  {
+    "case": "recovery",
+    "method": "bonferroni_scan",
+    "rule": "nominal",
+    "threshold": 0.1,
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.669756258234519,
+    "safe_certificate_fraction": 0.877970639032815,
+    "safe_certificate_se": 0.0004857660268838412
+  },
+  {
+    "case": "recovery",
+    "method": "cs_d0",
+    "rule": "nominal",
+    "threshold": 0.1,
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.6738787878787879,
+    "safe_certificate_fraction": 0.8833747841105354,
+    "safe_certificate_se": 0.0005790018263274828
+  },
+  {
+    "case": "recovery",
+    "method": "cs_d2e-06",
+    "rule": "nominal",
+    "threshold": 0.1,
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.6154110671936759,
+    "safe_certificate_fraction": 0.8067305699481866,
+    "safe_certificate_se": 0.0017758391618444185
+  },
+  {
+    "case": "recovery",
+    "method": "GR_plugin",
+    "rule": "risk_matched",
+    "threshold": 0.04795025860303387,
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.7417654808959157,
+    "safe_certificate_fraction": 0.9723661485319517,
+    "safe_certificate_se": 6.487928168425317e-05
+  },
+  {
+    "case": "recovery",
+    "method": "plugin",
+    "rule": "risk_matched",
+    "threshold": -5e-324,
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.0,
+    "safe_certificate_fraction": 0.0,
+    "safe_certificate_se": 0.0
+  },
+  {
+    "case": "recovery",
+    "method": "pointwise_rolling",
+    "rule": "risk_matched",
+    "threshold": 0.05683156480003131,
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.0,
+    "safe_certificate_fraction": 0.0,
+    "safe_certificate_se": 0.0
+  },
+  {
+    "case": "recovery",
+    "method": "pointwise_scan",
+    "rule": "risk_matched",
+    "threshold": 0.03516628091340785,
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.66333465085639,
+    "safe_certificate_fraction": 0.8695526770293609,
+    "safe_certificate_se": 0.0011262509063373997
+  },
+  {
+    "case": "recovery",
+    "method": "bonferroni_scan",
+    "rule": "risk_matched",
+    "threshold": 0.05604489985310502,
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.5520237154150197,
+    "safe_certificate_fraction": 0.7236373056994819,
+    "safe_certificate_se": 0.001367537872793834
+  },
+  {
+    "case": "recovery",
+    "method": "cs_d0",
+    "rule": "risk_matched",
+    "threshold": 0.057301944032588564,
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.5616758893280632,
+    "safe_certificate_fraction": 0.7362901554404147,
+    "safe_certificate_se": 0.0014599775553132488
+  },
+  {
+    "case": "recovery",
+    "method": "cs_d2e-06",
+    "rule": "risk_matched",
+    "threshold": 0.1,
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.6154110671936759,
+    "safe_certificate_fraction": 0.8067305699481866,
+    "safe_certificate_se": 0.0017758391618444185
+  },
+  {
+    "case": "sawtooth",
+    "method": "GR_plugin",
+    "rule": "nominal",
+    "threshold": 0.1,
+    "replications": 3000,
+    "false_trajectories": 2998,
+    "false_probability": 0.9993333333333333,
+    "false_ci": [
+      0.9975723661607839,
+      0.9998171569121904
+    ],
+    "certificate_fraction": 0.6585810276679842,
+    "safe_certificate_fraction": 0.929964360587002,
+    "safe_certificate_se": 0.0006277615693911938
+  },
+  {
+    "case": "sawtooth",
+    "method": "plugin",
+    "rule": "nominal",
+    "threshold": 0.1,
+    "replications": 3000,
+    "false_trajectories": 3000,
+    "false_probability": 1.0,
+    "false_ci": [
+      0.9987211512746742,
+      1.0
+    ],
+    "certificate_fraction": 0.6791607378129118,
+    "safe_certificate_fraction": 0.8714213836477986,
+    "safe_certificate_se": 0.0009693423778204132
+  },
+  {
+    "case": "sawtooth",
+    "method": "pointwise_rolling",
+    "rule": "nominal",
+    "threshold": 0.1,
+    "replications": 3000,
+    "false_trajectories": 1194,
+    "false_probability": 0.398,
+    "false_ci": [
+      0.38062547029187715,
+      0.41563541484808936
+    ],
+    "certificate_fraction": 0.21517918313570492,
+    "safe_certificate_fraction": 0.3350670859538784,
+    "safe_certificate_se": 0.0013370802515861014
+  },
+  {
+    "case": "sawtooth",
+    "method": "pointwise_scan",
+    "rule": "nominal",
+    "threshold": 0.1,
+    "replications": 3000,
+    "false_trajectories": 3000,
+    "false_probability": 1.0,
+    "false_ci": [
+      0.9987211512746742,
+      1.0
+    ],
+    "certificate_fraction": 0.9371818181818181,
+    "safe_certificate_fraction": 0.9687106918238994,
+    "safe_certificate_se": 0.00045698922800931465
+  },
+  {
+    "case": "sawtooth",
+    "method": "bonferroni_scan",
+    "rule": "nominal",
+    "threshold": 0.1,
+    "replications": 3000,
+    "false_trajectories": 1856,
+    "false_probability": 0.6186666666666667,
+    "false_ci": [
+      0.601144626480036,
+      0.6358851934224867
+    ],
+    "certificate_fraction": 0.2808155467720685,
+    "safe_certificate_fraction": 0.37675052410901466,
+    "safe_certificate_se": 0.0034786638957204834
+  },
+  {
+    "case": "sawtooth",
+    "method": "cs_d0",
+    "rule": "nominal",
+    "threshold": 0.1,
+    "replications": 3000,
+    "false_trajectories": 1591,
+    "false_probability": 0.5303333333333333,
+    "false_ci": [
+      0.5124469366174276,
+      0.5481421465599026
+    ],
+    "certificate_fraction": 0.2519881422924901,
+    "safe_certificate_fraction": 0.35045492662473793,
+    "safe_certificate_se": 0.0035401699703264157
+  },
+  {
+    "case": "sawtooth",
+    "method": "cs_d2e-06",
+    "rule": "nominal",
+    "threshold": 0.1,
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.031351778656126476,
+    "safe_certificate_fraction": 0.04988679245283019,
+    "safe_certificate_se": 0.0012405355384203427
+  },
+  {
+    "case": "sawtooth",
+    "method": "GR_plugin",
+    "rule": "risk_matched",
+    "threshold": 0.04795025860303387,
+    "replications": 3000,
+    "false_trajectories": 14,
+    "false_probability": 0.004666666666666667,
+    "false_ci": [
+      0.0027819139335313083,
+      0.007818332203691613
+    ],
+    "certificate_fraction": 0.3013478260869565,
+    "safe_certificate_fraction": 0.47946540880503136,
+    "safe_certificate_se": 0.0008577194053822684
+  },
+  {
+    "case": "sawtooth",
+    "method": "plugin",
+    "rule": "risk_matched",
+    "threshold": -5e-324,
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.0,
+    "safe_certificate_fraction": 0.0,
+    "safe_certificate_se": 0.0
+  },
+  {
+    "case": "sawtooth",
+    "method": "pointwise_rolling",
+    "rule": "risk_matched",
+    "threshold": 0.05683156480003131,
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.0,
+    "safe_certificate_fraction": 0.0,
+    "safe_certificate_se": 0.0
+  },
+  {
+    "case": "sawtooth",
+    "method": "pointwise_scan",
+    "rule": "risk_matched",
+    "threshold": 0.03516628091340785,
+    "replications": 3000,
+    "false_trajectories": 2,
+    "false_probability": 0.0006666666666666666,
+    "false_ci": [
+      0.00018284308780954395,
+      0.0024276338392159843
+    ],
+    "certificate_fraction": 0.0615836627140975,
+    "safe_certificate_fraction": 0.09798322851153038,
+    "safe_certificate_se": 0.0017227222745463287
+  },
+  {
+    "case": "sawtooth",
+    "method": "bonferroni_scan",
+    "rule": "risk_matched",
+    "threshold": 0.05604489985310502,
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.0008550724637681159,
+    "safe_certificate_fraction": 0.0013605870020964362,
+    "safe_certificate_se": 0.00017053196555157272
+  },
+  {
+    "case": "sawtooth",
+    "method": "cs_d0",
+    "rule": "risk_matched",
+    "threshold": 0.057301944032588564,
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.0018959156785243742,
+    "safe_certificate_fraction": 0.0030167714884696017,
+    "safe_certificate_se": 0.0002642179405856585
+  },
+  {
+    "case": "sawtooth",
+    "method": "cs_d2e-06",
+    "rule": "risk_matched",
+    "threshold": 0.1,
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.031351778656126476,
+    "safe_certificate_fraction": 0.04988679245283019,
+    "safe_certificate_se": 0.0012405355384203427
+  },
+  {
+    "case": "taper_ramp",
+    "method": "GR_plugin",
+    "rule": "nominal",
+    "threshold": 0.1,
+    "replications": 3000,
+    "false_trajectories": 27,
+    "false_probability": 0.009,
+    "false_ci": [
+      0.006192754075494602,
+      0.013063075372775495
+    ],
+    "certificate_fraction": 0.11847299077733858,
+    "safe_certificate_fraction": 0.14615447154471545,
+    "safe_certificate_se": 0.001010541750546561
+  },
+  {
+    "case": "taper_ramp",
+    "method": "plugin",
+    "rule": "nominal",
+    "threshold": 0.1,
+    "replications": 3000,
+    "false_trajectories": 2988,
+    "false_probability": 0.996,
+    "false_ci": [
+      0.9930210628765852,
+      0.9977103191878915
+    ],
+    "certificate_fraction": 0.8447048748353096,
+    "safe_certificate_fraction": 0.9598747967479675,
+    "safe_certificate_se": 0.000528506411067636
+  },
+  {
+    "case": "taper_ramp",
+    "method": "pointwise_rolling",
+    "rule": "nominal",
+    "threshold": 0.1,
+    "replications": 3000,
+    "false_trajectories": 739,
+    "false_probability": 0.24633333333333332,
+    "false_ci": [
+      0.23124580344362103,
+      0.2620696658096943
+    ],
+    "certificate_fraction": 0.6145691699604743,
+    "safe_certificate_fraction": 0.7554699186991869,
+    "safe_certificate_se": 0.0007383278832308414
+  },
+  {
+    "case": "taper_ramp",
+    "method": "pointwise_scan",
+    "rule": "nominal",
+    "threshold": 0.1,
+    "replications": 3000,
+    "false_trajectories": 3000,
+    "false_probability": 1.0,
+    "false_ci": [
+      0.9987211512746742,
+      1.0
+    ],
+    "certificate_fraction": 0.9836034255599471,
+    "safe_certificate_fraction": 0.9939609756097564,
+    "safe_certificate_se": 7.170558851125757e-05
+  },
+  {
+    "case": "taper_ramp",
+    "method": "bonferroni_scan",
+    "rule": "nominal",
+    "threshold": 0.1,
+    "replications": 3000,
+    "false_trajectories": 2999,
+    "false_probability": 0.9996666666666667,
+    "false_ci": [
+      0.9981141811156959,
+      0.9999411560581286
+    ],
+    "certificate_fraction": 0.8543517786561265,
+    "safe_certificate_fraction": 0.9268146341463415,
+    "safe_certificate_se": 0.0001749220999592204
+  },
+  {
+    "case": "taper_ramp",
+    "method": "cs_d0",
+    "rule": "nominal",
+    "threshold": 0.1,
+    "replications": 3000,
+    "false_trajectories": 2998,
+    "false_probability": 0.9993333333333333,
+    "false_ci": [
+      0.9975723661607839,
+      0.9998171569121904
+    ],
+    "certificate_fraction": 0.8548511198945982,
+    "safe_certificate_fraction": 0.9358975609756098,
+    "safe_certificate_se": 0.00020828771094431802
+  },
+  {
+    "case": "taper_ramp",
+    "method": "cs_d2e-06",
+    "rule": "nominal",
+    "threshold": 0.1,
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.5916337285902503,
+    "safe_certificate_fraction": 0.7301626016260161,
+    "safe_certificate_se": 0.0008089552170088044
+  },
+  {
+    "case": "taper_ramp",
+    "method": "GR_plugin",
+    "rule": "risk_matched",
+    "threshold": 0.04795025860303387,
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 3.952569169960474e-06,
+    "safe_certificate_fraction": 4.878048780487805e-06,
+    "safe_certificate_se": 2.815403525957852e-06
+  },
+  {
+    "case": "taper_ramp",
+    "method": "plugin",
+    "rule": "risk_matched",
+    "threshold": -5e-324,
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.0,
+    "safe_certificate_fraction": 0.0,
+    "safe_certificate_se": 0.0
+  },
+  {
+    "case": "taper_ramp",
+    "method": "pointwise_rolling",
+    "rule": "risk_matched",
+    "threshold": 0.05683156480003131,
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.0,
+    "safe_certificate_fraction": 0.0,
+    "safe_certificate_se": 0.0
+  },
+  {
+    "case": "taper_ramp",
+    "method": "pointwise_scan",
+    "rule": "risk_matched",
+    "threshold": 0.03516628091340785,
+    "replications": 3000,
+    "false_trajectories": 136,
+    "false_probability": 0.04533333333333334,
+    "false_ci": [
+      0.038452586272197074,
+      0.053376980168699344
+    ],
+    "certificate_fraction": 0.7115599472990777,
+    "safe_certificate_fraction": 0.8772439024390245,
+    "safe_certificate_se": 0.0007606285540716926
+  },
+  {
+    "case": "taper_ramp",
+    "method": "bonferroni_scan",
+    "rule": "risk_matched",
+    "threshold": 0.05604489985310502,
+    "replications": 3000,
+    "false_trajectories": 134,
+    "false_probability": 0.04466666666666667,
+    "false_ci": [
+      0.03783887191533797,
+      0.052659066323858875
+    ],
+    "certificate_fraction": 0.6323662714097497,
+    "safe_certificate_fraction": 0.7795138211382112,
+    "safe_certificate_se": 0.0008429588628036503
+  },
+  {
+    "case": "taper_ramp",
+    "method": "cs_d0",
+    "rule": "risk_matched",
+    "threshold": 0.057301944032588564,
+    "replications": 3000,
+    "false_trajectories": 134,
+    "false_probability": 0.04466666666666667,
+    "false_ci": [
+      0.03783887191533797,
+      0.052659066323858875
+    ],
+    "certificate_fraction": 0.6468919631093544,
+    "safe_certificate_fraction": 0.7974406504065039,
+    "safe_certificate_se": 0.0008780327778182023
+  },
+  {
+    "case": "taper_ramp",
+    "method": "cs_d2e-06",
+    "rule": "risk_matched",
+    "threshold": 0.1,
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.5916337285902503,
+    "safe_certificate_fraction": 0.7301626016260161,
+    "safe_certificate_se": 0.0008089552170088044
+  },
+  {
+    "case": "feedback",
+    "method": "GR_plugin",
+    "rule": "nominal",
+    "threshold": 0.1,
+    "replications": 3000,
+    "false_trajectories": 2953,
+    "false_probability": 0.9843333333333333,
+    "false_ci": [
+      0.9792300783910395,
+      0.9881978101436948
+    ],
+    "certificate_fraction": 0.8798616600790513,
+    "safe_certificate_fraction": 0.9566503427944604,
+    "safe_certificate_se": 0.0005078593601302499
+  },
+  {
+    "case": "feedback",
+    "method": "plugin",
+    "rule": "nominal",
+    "threshold": 0.1,
+    "replications": 3000,
+    "false_trajectories": 2990,
+    "false_probability": 0.9966666666666667,
+    "false_ci": [
+      0.9938746440277139,
+      0.9981883662384624
+    ],
+    "certificate_fraction": 0.8625638998682477,
+    "safe_certificate_fraction": 0.9194275332510627,
+    "safe_certificate_se": 0.0007173227469450719
+  },
+  {
+    "case": "feedback",
+    "method": "pointwise_rolling",
+    "rule": "nominal",
+    "threshold": 0.1,
+    "replications": 3000,
+    "false_trajectories": 821,
+    "false_probability": 0.27366666666666667,
+    "false_ci": [
+      0.2580098072047362,
+      0.28990241831826136
+    ],
+    "certificate_fraction": 0.474102766798419,
+    "safe_certificate_fraction": 0.5419885575209105,
+    "safe_certificate_se": 0.0009554944246529853
+  },
+  {
+    "case": "feedback",
+    "method": "pointwise_scan",
+    "rule": "nominal",
+    "threshold": 0.1,
+    "replications": 3000,
+    "false_trajectories": 2987,
+    "false_probability": 0.9956666666666667,
+    "false_ci": [
+      0.9925997876540877,
+      0.9974657803095393
+    ],
+    "certificate_fraction": 0.9743320158102766,
+    "safe_certificate_fraction": 0.9942046140134377,
+    "safe_certificate_se": 8.687046708886313e-05
+  },
+  {
+    "case": "feedback",
+    "method": "bonferroni_scan",
+    "rule": "nominal",
+    "threshold": 0.1,
+    "replications": 3000,
+    "false_trajectories": 947,
+    "false_probability": 0.31566666666666665,
+    "false_ci": [
+      0.2992797047208759,
+      0.3325250975091943
+    ],
+    "certificate_fraction": 0.7844940711462451,
+    "safe_certificate_fraction": 0.8898116138763197,
+    "safe_certificate_se": 0.0007933807661905637
+  },
+  {
+    "case": "feedback",
+    "method": "cs_d0",
+    "rule": "nominal",
+    "threshold": 0.1,
+    "replications": 3000,
+    "false_trajectories": 776,
+    "false_probability": 0.25866666666666666,
+    "false_ci": [
+      0.24331244103312627,
+      0.274638149951631
+    ],
+    "certificate_fraction": 0.7807088274044797,
+    "safe_certificate_fraction": 0.8889417797888385,
+    "safe_certificate_se": 0.0008515732874085468
+  },
+  {
+    "case": "feedback",
+    "method": "cs_d2e-06",
+    "rule": "nominal",
+    "threshold": 0.1,
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.40682081686429516,
+    "safe_certificate_fraction": 0.4678354997943234,
+    "safe_certificate_se": 0.001028816726087967
+  },
+  {
+    "case": "feedback",
+    "method": "GR_plugin",
+    "rule": "risk_matched",
+    "threshold": 0.04795025860303387,
+    "replications": 3000,
+    "false_trajectories": 9,
+    "false_probability": 0.003,
+    "false_ci": [
+      0.0015791325142942543,
+      0.005692043118679753
+    ],
+    "certificate_fraction": 0.5535217391304348,
+    "safe_certificate_fraction": 0.6365204579733992,
+    "safe_certificate_se": 0.0006259080142918643
+  },
+  {
+    "case": "feedback",
+    "method": "plugin",
+    "rule": "risk_matched",
+    "threshold": -5e-324,
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.0,
+    "safe_certificate_fraction": 0.0,
+    "safe_certificate_se": 0.0
+  },
+  {
+    "case": "feedback",
+    "method": "pointwise_rolling",
+    "rule": "risk_matched",
+    "threshold": 0.05683156480003131,
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.0,
+    "safe_certificate_fraction": 0.0,
+    "safe_certificate_se": 0.0
+  },
+  {
+    "case": "feedback",
+    "method": "pointwise_scan",
+    "rule": "risk_matched",
+    "threshold": 0.03516628091340785,
+    "replications": 3000,
+    "false_trajectories": 1,
+    "false_probability": 0.0003333333333333333,
+    "false_ci": [
+      5.8843941871566355e-05,
+      0.0018858188843041794
+    ],
+    "certificate_fraction": 0.5676086956521739,
+    "safe_certificate_fraction": 0.6527354243795419,
+    "safe_certificate_se": 0.0009962539681123604
+  },
+  {
+    "case": "feedback",
+    "method": "bonferroni_scan",
+    "rule": "risk_matched",
+    "threshold": 0.05604489985310502,
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.48821343873517786,
+    "safe_certificate_fraction": 0.561435259838201,
+    "safe_certificate_se": 0.0010592560498571828
+  },
+  {
+    "case": "feedback",
+    "method": "cs_d0",
+    "rule": "risk_matched",
+    "threshold": 0.057301944032588564,
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.5026245059288538,
+    "safe_certificate_fraction": 0.5780077265871384,
+    "safe_certificate_se": 0.0010858368434506548
+  },
+  {
+    "case": "feedback",
+    "method": "cs_d2e-06",
+    "rule": "risk_matched",
+    "threshold": 0.1,
+    "replications": 3000,
+    "false_trajectories": 0,
+    "false_probability": 0.0,
+    "false_ci": [
+      0.0,
+      0.0012788487253259629
+    ],
+    "certificate_fraction": 0.40682081686429516,
+    "safe_certificate_fraction": 0.4678354997943234,
+    "safe_certificate_se": 0.001028816726087967
+  }
+]

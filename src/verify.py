@@ -17,20 +17,26 @@ def same_json(a,b,tol,path):
 def compare(reference,fresh):
     reference,fresh=Path(reference),Path(fresh);files=arrays=0;maximum=0.;exact=0
     for p in sorted(reference.glob('*.npz')):
-        tol=1e-10 if p.name.startswith('field_') else 0.
+        tol=1e-10 if p.name.startswith(('field_','dense_field_','validation_')) else 0.
         with np.load(p) as a,np.load(fresh/p.name) as b:
             assert set(a.files)==set(b.files),p.name
             for key in a.files:
                 x,y=a[key],b[key];assert x.shape==y.shape,(p.name,key)
-                assert np.allclose(x,y,rtol=tol,atol=tol,equal_nan=True),(p.name,key)
-                identical=np.array_equal(x,y,equal_nan=True);exact+=int(identical)
+                if np.issubdtype(x.dtype,np.number) or x.dtype==bool:
+                    assert np.allclose(x,y,rtol=tol,atol=tol,equal_nan=True),(p.name,key)
+                    identical=np.array_equal(x,y,equal_nan=True)
+                else:
+                    identical=np.array_equal(x,y)
+                    assert identical,(p.name,key)
+                exact+=int(identical)
                 if x.size and np.issubdtype(x.dtype,np.floating):
                     mask=np.isfinite(x)&np.isfinite(y)
                     if mask.any():maximum=max(maximum,float(np.max(np.abs(x[mask]-y[mask]))))
                 arrays+=1
         files+=1
-    for p in sorted(reference.glob('*_summary.json')):
-        tol=1e-10 if p.name=='field_summary.json' else 0.
+    for p in sorted(reference.glob('*.json')):
+        if 'runtime' in p.name:continue
+        tol=1e-10 if p.name.startswith(('field_','dense_field_','validation_','prefix_','bvalue_blocks')) else 0.
         same_json(json.loads(p.read_text()),json.loads((fresh/p.name).read_text()),tol,p.name);files+=1
     return dict(passed=True,compared_files=files,compared_arrays=arrays,
                 exactly_equal_arrays=exact,maximum_absolute_array_difference=maximum,

@@ -45,10 +45,10 @@ def design(n=16384,stride=64,start_stride=256,min_age=256,max_age=8192):
     valid=(ages>=min_age)&(ages<=max_age)
     return times,starts,ages,valid
 
-def trace(y,delta=1e-6,alpha=.05,n_budget=16384,horizon=10,tolerance=.1):
+def trace(y,delta=1e-6,alpha=.05,n_budget=16384,horizon=10,tolerance=.1,checkpoint_stride=64):
     """Chronological replay. Starts and error budgets are fixed before outcomes."""
     y=np.asarray(y,dtype=int)
-    times,starts,ages,valid=design(n_budget)
+    times,starts,ages,valid=design(n_budget,stride=checkpoint_stride)
     times=times[times<=len(y)];ages=ages[:len(times)];valid=valid[:len(times)]
     cs=np.r_[0,np.cumsum(y)]
     counts=cs[times[:,None]]-cs[np.minimum(starts,len(y))[None,:]]

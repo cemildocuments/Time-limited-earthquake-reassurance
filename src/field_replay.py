@@ -27,7 +27,8 @@ def fit_models(x,offsets,step=.1):
 def one(task):
  root,meta,cfg=task;root=Path(root)
  m=np.loadtxt(root/meta['file'],delimiter=',',skiprows=1)[:,1];mc=meta['Mc'];m=m[m>=mc-1e-10]
- times=np.arange(256,len(m)-cfg['horizon']+1,64,dtype=int);offsets=cfg['field_offsets'];res={};summary=[]
+ stride=cfg.get('field_checkpoint_stride',64)
+ times=np.arange(256,len(m)-cfg['horizon']+1,stride,dtype=int);offsets=cfg['field_offsets'];res={};summary=[]
  models={k:[] for k in ['gr','tgr','bic','bg','bt','corner','weight','optimizer_success']}
  for t in times:
   fit=fit_models(m[max(0,t-512):t]-mc,offsets)
@@ -37,16 +38,16 @@ def one(task):
   y=(m>=mc+a-1e-10).astype(int);cs=np.r_[0,np.cumsum(y)];observed=(cs[times+cfg['horizon']]-cs[times])>0
   res[f'observed_a{a:g}']=observed
   for d in cfg['field_drifts']:
-   tr=trace(y,d,alpha=cfg['alpha']/len(offsets),horizon=cfg['horizon'],tolerance=cfg['risk_tolerance']);keep=tr['time']<=len(m)-cfg['horizon']
+   tr=trace(y,d,alpha=cfg['alpha']/len(offsets),horizon=cfg['horizon'],tolerance=cfg['risk_tolerance'],checkpoint_stride=stride);keep=tr['time']<=len(m)-cfg['horizon']
    for k,v in tr.items():res[f'a{a:g}_d{d:g}_{k}']=v[keep]
    yes=tr['certificate'][keep]
    summary.append(dict(catalogue=meta['id'],offset=a,delta=d,n=len(m),Mc=mc,target=mc+a,checkpoints=len(times),certificates=int(yes.sum()),certified_observed_exceedances=int((yes&observed).sum()),certificate_fraction=float(yes.mean()) if len(yes) else 0.,max_expiry=int(tr['expiry'][keep].max()) if len(yes) else 0,median_expiry=float(np.median(tr['expiry'][keep])) if len(yes) else 0.))
   yg=(m>=mc+a-cfg['field_magnitude_guard']-1e-10).astype(int)
-  g=trace(yg,cfg['primary_drift'],alpha=cfg['alpha']/len(offsets),horizon=cfg['horizon'],tolerance=cfg['risk_tolerance']);keep=g['time']<=len(m)-cfg['horizon']
+  g=trace(yg,cfg['primary_drift'],alpha=cfg['alpha']/len(offsets),horizon=cfg['horizon'],tolerance=cfg['risk_tolerance'],checkpoint_stride=stride);keep=g['time']<=len(m)-cfg['horizon']
   res[f'a{a:g}_guard_risk']=g['risk'][keep];res[f'a{a:g}_guard_expiry']=g['expiry'][keep]
   w=np.minimum(times,512);k=cs[times]-cs[times-w]
   res[f'a{a:g}_plugin_risk']=1-(1-k/w)**cfg['horizon'];res[f'a{a:g}_cp_risk']=1-(1-cp_upper(k,w))**cfg['horizon']
- np.savez_compressed(root/'results'/f'field_{meta["id"]}.npz',**res)
+ np.savez_compressed(root/'results'/f'{cfg.get("field_output_prefix","field")}_{meta["id"]}.npz',**res)
  return summary
 def run(root,workers=8):
  root=Path(root).resolve();cfg=json.load(open(root/'config.json'));meta=json.load(open(root/'data/catalogue_metadata.json'));start=time.perf_counter();rows=[]

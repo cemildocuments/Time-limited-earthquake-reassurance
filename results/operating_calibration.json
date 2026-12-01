@@ -1,0 +1,24 @@
+{
+  "n_per_scenario": 2000,
+  "order_statistic_rank": 100,
+  "methods": [
+    "GR_plugin",
+    "plugin",
+    "pointwise_rolling",
+    "pointwise_scan",
+    "bonferroni_scan",
+    "cs_d0",
+    "cs_d2e-06"
+  ],
+  "thresholds": [
+    0.04795025860303387,
+    -5e-324,
+    0.05683156480003131,
+    0.03516628091340785,
+    0.05604489985310502,
+    0.057301944032588564,
+    0.1
+  ],
+  "risk_target": 0.05,
+  "quantile_ties": "strictly below the selected score"
+}

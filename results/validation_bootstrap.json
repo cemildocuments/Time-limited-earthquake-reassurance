@@ -1,0 +1,68 @@
+[
+  {
+    "offset": 1.0,
+    "block_length": 4,
+    "replications": 2000,
+    "mean_difference": -0.01431139471422995,
+    "percentile_interval": [
+      -0.0217536920013721,
+      -0.006678244777580924
+    ],
+    "interpretation": "Descriptive within-site block-bootstrap interval, conditional on these six selected sites."
+  },
+  {
+    "offset": 1.0,
+    "block_length": 8,
+    "replications": 2000,
+    "mean_difference": -0.01431139471422995,
+    "percentile_interval": [
+      -0.02338222034458426,
+      -0.005620416599888326
+    ],
+    "interpretation": "Descriptive within-site block-bootstrap interval, conditional on these six selected sites."
+  },
+  {
+    "offset": 1.5,
+    "block_length": 4,
+    "replications": 2000,
+    "mean_difference": 0.0003165616543256244,
+    "percentile_interval": [
+      -0.002498474137446331,
+      0.003243827524744826
+    ],
+    "interpretation": "Descriptive within-site block-bootstrap interval, conditional on these six selected sites."
+  },
+  {
+    "offset": 1.5,
+    "block_length": 8,
+    "replications": 2000,
+    "mean_difference": 0.0003165616543256244,
+    "percentile_interval": [
+      -0.0028102547247587685,
+      0.0038925491630775488
+    ],
+    "interpretation": "Descriptive within-site block-bootstrap interval, conditional on these six selected sites."
+  },
+  {
+    "offset": 2.0,
+    "block_length": 4,
+    "replications": 2000,
+    "mean_difference": 0.0005134409344985208,
+    "percentile_interval": [
+      2.4889801967640017e-05,
+      0.001066396572889909
+    ],
+    "interpretation": "Descriptive within-site block-bootstrap interval, conditional on these six selected sites."
+  },
+  {
+    "offset": 2.0,
+    "block_length": 8,
+    "replications": 2000,
+    "mean_difference": 0.0005134409344985208,
+    "percentile_interval": [
+      -0.0001503607961605714,
+      0.0013343610185368436
+    ],
+    "interpretation": "Descriptive within-site block-bootstrap interval, conditional on these six selected sites."
+  }
+]

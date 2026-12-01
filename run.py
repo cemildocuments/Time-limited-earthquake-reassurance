@@ -12,6 +12,8 @@ from field_replay import run as field
 from feasibility import run as feasibility
 from stale_replay import run as stale
 from verify import compare
+from revision_experiments import run as revision
+from catalogue_validation import run as validation
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
@@ -30,12 +32,15 @@ def main():
     subprocess.run([sys.executable,'-m','unittest','discover','-s',str(ROOT/'tests'),'-v'],check=True)
     output.mkdir(parents=True,exist_ok=True);(output/'results').mkdir(exist_ok=True)
     shutil.copy2(ROOT/'config.json',output/'config.json')
+    shutil.copy2(ROOT/'revision_config.json',output/'revision_config.json')
     shutil.copytree(ROOT/'data',output/'data',dirs_exist_ok=True)
     cfg=json.loads((output/'config.json').read_text())
     simulate(cfg,output/'results',args.backend)
     field(output,args.workers)
     feasibility(output)
     stale(output)
+    revision(output,args.workers)
+    validation(output,args.workers)
     report=compare(ROOT/'results',output/'results')
     report.update(seconds=time.perf_counter()-start,backend=args.backend,workers=args.workers,
                   python=sys.version,platform=platform.platform())
